@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Sora Download & Delete",
+  "version": "1.0",
+  "description": "Add download and permanent delete buttons to Sora images",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://sora.chatgpt.com/*",
+    "https://videos.openai.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://sora.chatgpt.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Sora Download & Delete"
+  }
+}
